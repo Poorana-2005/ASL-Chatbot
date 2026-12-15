@@ -1,0 +1,16 @@
+# Excluded for now
+chatgpt.py
+AtoZ_3.1/
+
+# Temporary files
+temp_audio.mp3
+project_tree.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example

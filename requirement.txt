@@ -1,0 +1,7 @@
+python 3.12.3
+pip install opencv-python tensorflow keras tensorflow-keras pandas numpy openai pillow enchant openai pyttsx3 pyenchant pynput keyboard msvc-runtime
+
+openai key web =https://platform.openai.com/settings/organization/api-keys
+       1.enter into the web url   (https://platform.openai.com/settings/organization/api-keys)
+       2.create an open ai key   
+       3.paste the created private key in the chatgpt.py file
